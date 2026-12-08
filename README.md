@@ -1,6 +1,6 @@
-# Day Trip Planner
+# Feature/Route-evaluator
 
-Sherry and Shannon
+Shannon
 
 This part of our project checks one route at a time. It uses opening hours, travel times, and the return deadline to make a schedule. It checks the total cost against the budget, tries to fit lunch into the preferred time, and lists booking links.
 
