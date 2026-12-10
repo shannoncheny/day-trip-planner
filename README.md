@@ -29,7 +29,7 @@ In PyCharm, open the repository folder and run `app.py` using the Python 3.12 in
 
 Choose New York and keep the default settings. Pick **David Zwirner** as must-visit and **Gagosian** as optional. Select **Pastis** and **RH Rooftop Restaurant**, then click **Find itineraries**. The estimates for those lunch options are **$52** and **$72** per person. Both galleries are free and walking costs $0. The results show arrival and departure times, total cost, and booking links where available.
 
-To run Shannon's standalone Baltimore route evaluator demo, use one of these commands:
+To run a standalone Baltimore route evaluator demo, use one of these commands:
 
 ```bash
 python demo.py
