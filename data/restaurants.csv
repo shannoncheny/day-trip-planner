@@ -1,0 +1,5 @@
+id,name,category,open_time,close_time,duration_min,cost_usd,reservation_required,reservation_url,last_entry_time,address,source_url
+R01,Miss Shirley's Cafe (Inner Harbor),brunch,08:00,15:00,60,28.00,no,,,750 E Pratt St,https://www.missshirleys.com/locations/main-locations-new
+R02,Phillips Seafood,seafood,11:00,21:00,60,42.00,no,https://www.opentable.com/phillips-seafood-reservations-baltimore/?restref=75457,,601 E Pratt St,https://phillipsseafood.com/locations/baltimore/
+R03,Shake Shack (Inner Harbor),burgers,10:00,24:00,35,18.00,no,,,400 E Pratt St,https://shakeshack.com/location/inner-harbor-md
+R04,Ekiben (Locust Point),asian_fusion,11:00,15:30,45,20.00,no,,,801 E Fort Ave,https://www.ekibenbaltimore.com/

@@ -1,0 +1,6 @@
+id,name,category,open_time,close_time,duration_min,cost_usd,reservation_required,reservation_url,last_entry_time,address,source_url
+A01,National Aquarium,aquarium,10:00,18:00,120,49.95,yes,https://cart.aqua.org/webstore/shop/viewitems.aspx?c=ga&cg=nai,17:00,501 E Pratt St,https://aqua.org/visit
+A02,Maryland Science Center,science,10:00,17:00,90,34.95,no,https://www.mdsci.org/plan-a-visit/tickets-hours/,,601 Light St,https://www.mdsci.org/plan-a-visit/tickets-hours/
+A03,American Visionary Art Museum,art,10:00,17:00,75,20.00,no,https://avam.ticketing.veevartapp.com/tickets/view/list/,,800 Key Hwy,https://www.avam.org/visit
+A04,USS Constellation,history,10:00,16:30,45,21.95,no,https://historicships.org/visit/tickets,16:00,301 E Pratt St (Pier 1),https://historicships.org/visit/hours
+A05,The Walters Art Museum,art,10:00,17:00,60,0.00,no,,,600 N Charles St,https://thewalters.org/visit/
